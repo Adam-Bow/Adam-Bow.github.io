@@ -1,11 +1,222 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>The most dangerous engineer alive</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adam Bowling | Electrical and Computer Engineering</title>
+  <meta name="description" content="Adam Bowling is an electrical and computer engineering student at Mississippi State University. Projects, experience, resume and contact details.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body> 
-    <h1>How about multiple disciplines? How about talented and drives stick? How about hard working and respectful? I lost my wifi 10 weeks ago, 21 assignments completed. My agent commented "you the guy" 3 weeks ago, not mean. Nobody has been faster than me since 12, and I run a 6 minute mile. My testimony: I'm nothing but pure. And I asked you if you wanna be in the big group project, but you like scrawny guys.</h1>
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoQW2u4LWxyaxLngMR90w1q9oexiIveiyncaltDtSg5Q&s=10" alt="A descriptive summary of the image">
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
+<div class="page" id="top">
+
+  <!-- The trace down the left edge. Drawn by site.js, nothing to edit here. -->
+  <div class="rail" aria-hidden="true">
+    <svg id="trace" xmlns="http://www.w3.org/2000/svg">
+      <path id="trace-base" class="base" d=""/>
+      <path id="trace-drawn" class="drawn" d=""/>
+      <g id="nodes"></g>
+      <circle id="head" class="head" r="6" cx="-20" cy="-20"/>
+    </svg>
+  </div>
+
+  <header class="top" id="site-header">
+    <a class="brand" href="#top">
+      <svg class="glyph" viewBox="0 0 32 16" aria-hidden="true"><path d="M1 8 C6 -2 10 -2 16 8 S26 18 31 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <span>Adam Bowling</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="icon-key" id="theme" type="button" aria-label="Switch between light and dark theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4 a8 8 0 0 1 0 16 Z" fill="currentColor"/></svg>
+    </button>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-main">
+        <h1 id="name"><span>Adam</span> <span>Bowling</span></h1>
+        <p class="tagline">Electrical and computer engineering student</p>
+        <p class="intro">One or two sentences on what you build and what kind of work you want to do next.</p>
+        <p class="actions">
+          <a class="key primary" href="#projects">View projects</a>
+          <a class="key" href="mailto:you@example.com">Say hello</a>
+        </p>
+      </div>
+
+      <dl class="glance" aria-label="At a glance">
+        <div><dt>School</dt><dd>Mississippi State University</dd></div>
+        <div><dt>Focus</dt><dd>Electrical and computer engineering</dd></div>
+        <div><dt>Graduation</dt><dd>Expected month and year</dd></div>
+        <div><dt>Status</dt><dd><span class="led" aria-hidden="true"></span>Open to internships and entry-level roles</dd></div>
+      </dl>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section" data-node aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div>
+        <!--
+          TO ADD A PROJECT: copy one whole <li class="project">...</li> block, paste it below the last one, and change the text.
+          Give the new block a different id on the panel and the same id in aria-controls (for example panel-4).
+          Add class "open" to the <li> and set aria-expanded="true" if you want it open when the page loads.
+        -->
+        <ul class="projects">
+          <li class="project open">
+            <button class="p-head" type="button" aria-expanded="true" aria-controls="panel-1">
+              <span class="p-name">Project title</span>
+              <span class="p-line">One sentence on what it is and why it matters.</span>
+              <span class="p-tags">Tool, tool, tool</span>
+              <span class="p-icon" aria-hidden="true"></span>
+            </button>
+            <div class="p-panel" id="panel-1">
+              <div class="p-inner">
+                <p>Two or three sentences: the problem, what you built, and what you measured or learned.</p>
+                <dl class="facts">
+                  <div><dt>Role</dt><dd>Your part in the project</dd></div>
+                  <div><dt>When</dt><dd>Semester or dates</dd></div>
+                </dl>
+                <p><a class="key" href="#projects">Read the report</a></p>
+              </div>
+            </div>
+          </li>
+          <li class="project">
+            <button class="p-head" type="button" aria-expanded="false" aria-controls="panel-2">
+              <span class="p-name">Project title</span>
+              <span class="p-line">One sentence on what it is and why it matters.</span>
+              <span class="p-tags">Tool, tool, tool</span>
+              <span class="p-icon" aria-hidden="true"></span>
+            </button>
+            <div class="p-panel" id="panel-2">
+              <div class="p-inner">
+                <p>Two or three sentences: the problem, what you built, and what you measured or learned.</p>
+                <dl class="facts">
+                  <div><dt>Role</dt><dd>Your part in the project</dd></div>
+                  <div><dt>When</dt><dd>Semester or dates</dd></div>
+                </dl>
+                <p><a class="key" href="#projects">Read the report</a></p>
+              </div>
+            </div>
+          </li>
+          <li class="project">
+            <button class="p-head" type="button" aria-expanded="false" aria-controls="panel-3">
+              <span class="p-name">Project title</span>
+              <span class="p-line">One sentence on what it is and why it matters.</span>
+              <span class="p-tags">Tool, tool, tool</span>
+              <span class="p-icon" aria-hidden="true"></span>
+            </button>
+            <div class="p-panel" id="panel-3">
+              <div class="p-inner">
+                <p>Two or three sentences: the problem, what you built, and what you measured or learned.</p>
+                <dl class="facts">
+                  <div><dt>Role</dt><dd>Your part in the project</dd></div>
+                  <div><dt>When</dt><dd>Semester or dates</dd></div>
+                </dl>
+                <p><a class="key" href="#projects">Read the report</a></p>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE: delete this whole section, and its link in the header, if you have nothing to list yet. -->
+    <section id="experience" class="section" data-node aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <ol class="roles">
+        <!-- TO ADD A ROLE: copy one <li class="role">...</li> block. -->
+        <li class="role">
+          <p class="when">Month Year to Month Year<span>City, State</span></p>
+          <div>
+            <h3>Role title</h3>
+            <p class="org">Organization</p>
+            <p class="result">One-line result, with a number if you have one</p>
+            <ul>
+              <li>What you did, starting with a verb.</li>
+              <li>A second thing you did, and how it turned out.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="role">
+          <p class="when">Month Year to Month Year<span>City, State</span></p>
+          <div>
+            <h3>Role title</h3>
+            <p class="org">Organization</p>
+            <p class="result">One-line result, with a number if you have one</p>
+            <ul>
+              <li>What you did, starting with a verb.</li>
+              <li>A second thing you did, and how it turned out.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" data-node aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div class="about">
+        <div class="about-text">
+          <p>Two or three sentences about what you're interested in and the kind of work you want to do.</p>
+          <p>One or two sentences on what you've worked on so far and what you want to learn next.</p>
+        </div>
+        <aside class="card" aria-label="Education">
+          <h3>Mississippi State University</h3>
+          <p>Degree, for example B.S. in Electrical and Computer Engineering</p>
+          <p>Month Year to Month Year (expected)</p>
+          <p class="gpa"><strong>0.0 / 4.0</strong> GPA</p>
+          <p class="card-label">Coursework</p>
+          <p>Course, course, course, course</p>
+        </aside>
+      </div>
+
+      <div class="toolkit">
+        <h3>Toolkit</h3>
+        <dl>
+          <!-- TO ADD A GROUP: copy one <div>...</div> block. TO ADD A TOOL: copy one <li>. -->
+          <div><dt>Group name</dt><dd><ul><li>Tool name</li><li>Tool name</li><li>Tool name</li></ul></dd></div>
+          <div><dt>Group name</dt><dd><ul><li>Tool name</li><li>Tool name</li><li>Tool name</li></ul></dd></div>
+          <div><dt>Group name</dt><dd><ul><li>Tool name</li><li>Tool name</li><li>Tool name</li></ul></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact" data-node aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <div>
+        <p class="contact-lead">Looking for an intern or an entry-level engineer? Send me a note about the role, a project, or a question.</p>
+        <p class="email"><a href="mailto:you@example.com">you@example.com</a></p>
+        <p class="actions">
+          <a class="key primary" href="assets/Adam-Bowling-Resume.pdf">Download resume (PDF)</a>
+          <a class="key" href="https://www.linkedin.com/in/your-profile">LinkedIn</a>
+          <a class="key" href="https://github.com/Adam-Bow">GitHub</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <p>&copy; 2026 Adam Bowling</p>
+    <p>Made with care and a few volts.</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</div>
+
+<script src="site.js"></script>
 </body>
 </html>
